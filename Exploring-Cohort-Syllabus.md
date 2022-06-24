@@ -1,10 +1,8 @@
-# Exploring Cohort Syllabus
-
-## Goals
+# Goals
 
 Develop Future Tech Leads
 
-### Topics
+## Topics
 * __Project Build Tools__
   * Docker
   * ESLint/TSLint
