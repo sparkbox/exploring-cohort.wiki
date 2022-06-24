@@ -5,7 +5,7 @@ Develop Future Tech Leads
 ## Topics
 ### __Project Build Tools__
   * Docker
-  * ESLint/TSLint
+  * ESLint
   * Stylelint
   * Test Suite
   * Webpack
